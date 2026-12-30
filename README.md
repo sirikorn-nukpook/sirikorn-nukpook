@@ -38,10 +38,13 @@ Computer Engineering Student at SIIT, Thammasat University, Thailand.
 - Translated the ERD into relational tables.
 - Implemented the database schema using SQL in MySQL Workbench and populated it with sample media data.
 
-### Hospital Web App — UX/UI Design
-- User research and interviews
-- Paper prototyping
-- Home and Patient List interface design in Figma
+### CoreCare — Healthcare Web Application UI/UX Design
+
+**HCI Team Project | Figma, Paper Prototyping**
+
+- Designed the Home Dashboard and Patient List interfaces using Figma for a healthcare web application.
+- Collaborated with a teammate to create paper prototypes and gathered feedback from classmates.
+- Participated in online physician interviews to understand healthcare workflow challenges and user requirements, and edited the interview videos.
 
 ## Currently Learning
 
