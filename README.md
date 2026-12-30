@@ -29,6 +29,9 @@ Computer Engineering Student at SIIT, Thammasat University, Thailand.
 ## Academic Projects
 
 ### MovieUniverse — Media Database System
+
+[Source Code](https://github.com/sirikorn-nukpook/MovieUniverse)
+
 - Relational database design
 - ER diagrams and relational schemas
 - MySQL and REST API development
