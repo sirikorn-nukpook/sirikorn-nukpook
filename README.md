@@ -42,6 +42,8 @@ Computer Engineering Student at SIIT, Thammasat University, Thailand.
 
 **HCI Team Project | Figma, Paper Prototyping**
 
+[Project Case Study](https://github.com/sirikorn-nukpook/CoreCare)
+
 - Designed the Home Dashboard and Patient List interfaces using Figma for a healthcare web application.
 - Collaborated with a teammate to create paper prototypes and gathered feedback from classmates.
 - Participated in online physician interviews to understand healthcare workflow challenges and user requirements, and edited the interview videos.
