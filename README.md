@@ -28,13 +28,15 @@ Computer Engineering Student at SIIT, Thammasat University, Thailand.
 
 ## Academic Projects
 
-### MovieUniverse — Media Database System
+### MovieUniverse — Cross-referencing Media Universe
+
+**Database Programming Team Project | MySQL, SQL, ER Diagram**
 
 [Source Code](https://github.com/sirikorn-nukpook/MovieUniverse)
 
-- Relational database design
-- ER diagrams and relational schemas
-- MySQL and REST API development
+- Designed an Entity-Relationship Diagram (ERD) to model relationships among movies, series, books, and media universes.
+- Translated the ERD into relational tables.
+- Implemented the database schema using SQL in MySQL Workbench and populated it with sample media data.
 
 ### Hospital Web App — UX/UI Design
 - User research and interviews
